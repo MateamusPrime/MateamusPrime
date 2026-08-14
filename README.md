@@ -24,7 +24,7 @@ Live product, source private.
 
 **[Cabinetry](https://github.com/MateamusPrime/Cabinetry)** — cabinet design, cut lists, guillotine sheet-nesting optimizer, and job estimating from one model. Pure TypeScript domain layer with no React in it, so the 3D view and the cut list provably come from the same calculation. 89 tests.
 
-**[RouletteSystemTracker](https://github.com/MateamusPrime/RouletteSystemTracker)** — simulates 225 combinations of betting system against a live session and ranks them. Also computes whether the leader's lead means anything, correcting for multiple comparisons and for the fact that a straight-up bet swings six times harder than an even-money one. It will tell you a 20-spin winner is noise, because it is.
+**[RouletteSystemTracker](https://github.com/MateamusPrime/RouletteSystemTracker)** — simulates 1,430 combinations of betting system against a live session and ranks them. Also computes whether the leader's lead means anything, correcting for comparing a field that size at once and for the fact that a straight-up bet swings six times harder than an even-money one. It will tell you a 20-spin winner is noise, because it is.
 
 ---
 
