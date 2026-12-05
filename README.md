@@ -10,10 +10,10 @@ I came up through systems analysis and technical project management, which is wh
 
 ### Shipped
 
-**[Operations Toolbox](https://github.com/MateamusPrime/operations-toolbox-case-study)** — internal operations platform in production at an engineering consultancy. 58 tool modules across six utility clients, access control scoped by project and department, Celery background jobs, 60+ SQL migrations. FastAPI · React · PostgreSQL · Docker.
+**[Operations Toolbox](https://github.com/MateamusPrime/operations-toolbox-case-study)** — internal operations platform in production at an engineering consultancy. 58 tool modules across six utility clients, access control scoped by project and department, Celery background jobs, 60+ SQL migrations. FastAPI · React · PostgreSQL · Docker.\
 [Live demo](https://aep-toolbox.vercel.app) · source private, [case study here](https://github.com/MateamusPrime/operations-toolbox-case-study)
 
-**[BreedSuite](https://breedsuite.com)** — multi-tenant SaaS for professional breeders across 16 species. 50+ API modules, Stripe subscription tiers with server-side feature gating, row-level security, P&L reporting, custom report builder. React · Express · Drizzle ORM · PostgreSQL · Stripe.
+**[BreedSuite](https://breedsuite.com)** — multi-tenant SaaS for professional breeders across 16 species. 50+ API modules, Stripe subscription tiers with server-side feature gating, row-level security, P&L reporting, custom report builder. React · Express · Drizzle ORM · PostgreSQL · Stripe.\
 Live product, source private.
 
 **[Portfolio RAG chatbot](https://mattfranzen.dev)** — chunking, Voyage AI embeddings, cosine-similarity retrieval over Supabase pgvector, Claude answers grounded in retrieved context. Serverless on Supabase Edge Functions.
