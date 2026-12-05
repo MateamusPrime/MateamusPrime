@@ -27,6 +27,9 @@ Live product, source private.
 
 **[RouletteSystemTracker](https://github.com/MateamusPrime/RouletteSystemTracker)** — simulates 1,430 combinations of betting system against a live session and ranks them. Also computes whether the leader's lead means anything, correcting for comparing a field that size at once and for the fact that a straight-up bet swings six times harder than an even-money one. It will tell you a 20-spin winner is noise, because it is.
 
+**[Blackwood Manor](https://github.com/MateamusPrime/Blackwood-Manor-Text-Adventure)** — haunted-house text adventure in the browser. 33 hand-drawn ASCII rooms, a 75-alias verb parser, and a fully data-driven world model. Next.js · React · TypeScript.\
+[Play it](https://blackwood-manor-text-adventure.vercel.app)
+
 ---
 
 ### Working with
