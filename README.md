@@ -20,7 +20,8 @@ Live product, source private.
 
 ### Public code
 
-**[4waychess](https://github.com/MateamusPrime/4waychess)** — four-player chess on a 14×14 board. No published perft reference data exists for this game, so correctness rests on a second independent implementation of the entire ruleset that the fast path is diffed against across millions of random positions. Engine is zero-dependency pure TypeScript, with its purity enforced by architecture tests rather than convention.
+**[4waychess](https://github.com/MateamusPrime/4waychess)** — four-player chess on a 14×14 board. No published perft reference data exists for this game, so correctness rests on a second independent implementation of the entire ruleset that the fast path is diffed against across millions of random positions. Engine is zero-dependency pure TypeScript, with its purity enforced by architecture tests rather than convention.\
+[Play it](https://4waychess.tallystickstudios.com)
 
 **[Cabinetry](https://github.com/MateamusPrime/Cabinetry)** — cabinet design, cut lists, guillotine sheet-nesting optimizer, and job estimating from one model. Pure TypeScript domain layer with no React in it, so the 3D view and the cut list provably come from the same calculation. 89 tests.
 
